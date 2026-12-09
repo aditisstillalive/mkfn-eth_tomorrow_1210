@@ -25,9 +25,10 @@ Pick: 2, tightened with the shelf rationale.
 """
 import os
 
+# Pass 2: one catalyst only (CPI); FOMC clause cut so direction, catalyst and level agree.
 TEXT = (
-    "ETH trades up to $1,480 on Thu Dec 10 as the 08:30 ET US November CPI print "
-    "lands after the hawkish-priced FOMC hike. Invalidation: any trade below $1,403."
+    "Long ETH: it tags $1,480 on Thu Dec 10 after the 08:30 ET US November CPI release. "
+    "Invalidated by any trade below $1,403."
 )
 LIMIT = 240
 
